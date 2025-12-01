@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jenis Lahan Basah</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+    /* Reset & Font */
+    body {
+        margin: 0;
+        font-family: 'Poppins', sans-serif;
+        background-color: #f2f2f2;
+        padding: 50px 20px;
+        position: relative;
+        z-index: 1;
+    }
+
+    /* Video Background */
+    .video-bg {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        z-index: -1;
+        opacity: 0.5; /* transparansi agar teks terlihat */
+    }
+
+    h1 {
+        text-align: center;
+        color: #0FA958;
+        margin-bottom: 50px;
+        text-shadow: 1px 1px 4px rgba(0,0,0,0.5);
+    }
+
+    .card-container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        justify-content: center;
+    }
+
+    .card {
+        background-color: rgba(255,255,255,0.9); /* semi transparan supaya bg video terlihat */
+        border-radius: 15px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        width: 250px;
+        overflow: hidden;
+        transition: transform 0.3s, box-shadow 0.3s;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+
+    .card img {
+        width: 100%;
+        height: 150px;
+        object-fit: cover;
+    }
+
+    .card-body {
+        padding: 20px;
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .card-body h3 {
+        margin-top: 0;
+        font-size: 22px;
+        color: #0FA958;
+    }
+
+    .card-body p {
+        font-size: 16px;
+        color: #333;
+        line-height: 1.5;
+    }
+
+    .btn-link {
+        display: block;
+        text-align: center;
+        margin-top: 15px;
+        padding: 10px 20px;
+        background-color: #0FA958;
+        color: white;
+        text-decoration: none;
+        border-radius: 8px;
+        font-weight: 600;
+        transition: background 0.3s, transform 0.3s;
+    }
+
+    .btn-link:hover {
+        background-color: #0d8c4a;
+        transform: translateY(-2px);
+    }
+
+    @media(max-width: 768px){
+        .card-container {
+            flex-direction: column;
+            align-items: center;
+        }
+    }
+</style>
+</head>
+<body>
+
+<!-- Video Background -->
+<video class="video-bg" autoplay muted loop>
+    <source src="LatarBelakang.mp4" type="video/mp4">
+    Browser Anda tidak mendukung video.
+</video>
+
+<h1>Jenis-Jenis Lahan Basah</h1>
+
+<div class="card-container">
+    <!-- Card 1: Rawa -->
+    <div class="card">
+        <img src="Rawa.jpeg" alt="Rawa">
+        <div class="card-body">
+            <div>
+                <h3>Rawa</h3>
+                <p>Rawa adalah lahan basah yang selalu atau sesekali tergenang air tawar, menjadi habitat berbagai flora dan fauna.</p>
+            </div>
+            <a href="https://www.youtube.com/watch?v=KluWVxd49Bg" target="_blank" class="btn-link">Tonton Video</a>
+        </div>
+    </div>
+
+    <!-- Card 2: Danau -->
+    <div class="card">
+        <img src="danau.jpg" alt="Danau">
+        <div class="card-body">
+            <div>
+                <h3>Danau</h3>
+                <p>Danau adalah badan air besar yang dikelilingi daratan, menyediakan ekosistem bagi ikan dan tanaman air.</p>
+            </div>
+            <a href="https://www.youtube.com/watch?v=IVqPLZpZOSg" target="_blank" class="btn-link">Tonton Video</a>
+        </div>
+    </div>
+
+    <!-- Card 3: Sungai & Delta -->
+    <div class="card">
+        <img src="sungai.jpg" alt="Sungai & Delta">
+        <div class="card-body">
+            <div>
+                <h3>Sungai & Delta</h3>
+                <p>Sungai dan delta membentuk ekosistem lahan basah penting bagi ikan, burung, dan tumbuhan air.</p>
+            </div>
+            <a href="https://www.youtube.com/watch?v=1WlmGyN9VXs" target="_blank" class="btn-link">Tonton Video</a>
+        </div>
+    </div>
+
+    <!-- Card 4: Hutan Mangrove -->
+    <div class="card">
+        <img src="mangrove.webp" alt="Hutan Mangrove">
+        <div class="card-body">
+            <div>
+                <h3>Hutan Mangrove</h3>
+                <p>Hutan mangrove tumbuh di pesisir berlumpur dan melindungi pantai dari erosi, menjadi habitat ikan dan kepiting.</p>
+            </div>
+            <a href="https://www.youtube.com/watch?v=Sp8SrFWL27M" target="_blank" class="btn-link">Tonton Video</a>
+        </div>
+    </div>
+
+    <!-- Card 5: Lahan Gambut -->
+    <div class="card">
+        <img src="gambut.jpg" alt="Lahan Gambut">
+        <div class="card-body">
+            <div>
+                <h3>Lahan Gambut</h3>
+                <p>Lahan gambut memiliki tanah organik tebal dan selalu lembap, berperan penting dalam menyimpan karbon dan mendukung biodiversitas.</p>
+            </div>
+            <a href="https://www.youtube.com/watch?v=4bRgUShrC1w" target="_blank" class="btn-link">Tonton Video</a>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
